@@ -360,3 +360,9 @@ performance counters, event logs, CIM/registry discovery, RSoP/GPO report (eleva
 shrink (`-WhatIf` first). Items the build left out or marked below 90% confidence include: Microsoft 365 Apps
 version/platform registry values, frxdrv/frxdrvvt driver service names, multi-session detection,
 Get-ScheduledTaskInfo property names, and pwsh path quoting in the scheduled task action.
+
+## Need help with this in production?
+
+Built and maintained by **Eric Orr** at [WCC Group](https://wccgroup.net), an independent consultancy for VDI (Omnissa Horizon, Citrix, Azure Virtual Desktop), hybrid cloud, infrastructure and Zero Trust security.
+
+Want a second set of eyes on your environment, or help rolling this out? Get in touch at [wccgroup.net](https://wccgroup.net) or follow [WCC Group on LinkedIn](https://www.linkedin.com/company/wcc-group-llc/).
