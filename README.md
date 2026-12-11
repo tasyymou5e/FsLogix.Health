@@ -11,9 +11,6 @@ or later (build 26100+). Runs as a standard user; checks that need admin return 
 The dashboard running under PowerShell 7 on Windows 11 Enterprise (build 26300). FSLogix isn't installed on this
 machine, so most checks report `Info` or `Skipped` and every repair is `NotNeeded`.
 
-**Demo videos:** [dashboard tour](screenshots/dashboard-demo.mp4) (1.5 min) ·
-[details and repair features](screenshots/details-features.mp4) (2.3 min)
-
 ![Dashboard overview](screenshots/10-dashboard-overview.png)
 
 <details>
