@@ -3,30 +3,51 @@
 PowerShell 7 module + menu-driven WPF dashboard for FSLogix health checks. **Default mode is Office
 Containers (ODFC) only** — profile-container checks run only when you switch the container mode.
 
+Requirements: PowerShell 7.4+ (latest stable at build time 7.6.6), Windows 11 24H2 / Windows Server 2025
+or later (build 26100+). Runs as a standard user; checks that need admin return `Skipped`.
+
 ## Screenshots
 
-Console mode under PowerShell 7.4.6. Taken on a test host without FSLogix installed, so most checks
-report `Skipped` or `Info`; the WPF dashboard needs Windows and isn't shown. More in [screenshots/](screenshots/README.md).
+The dashboard running under PowerShell 7 on Windows 11 Enterprise (build 26300). FSLogix isn't installed on this
+machine, so most checks report `Info` or `Skipped` and every repair is `NotNeeded`.
 
-**Console health check** (`-NoGui`)
+**Demo videos:** [dashboard tour](screenshots/dashboard-demo.mp4) (1.5 min) ·
+[details and repair features](screenshots/details-features.mp4) (2.3 min)
+
+![Dashboard overview](screenshots/10-dashboard-overview.png)
+
+<details>
+<summary>More: Office Containers, repair plan, repair preview, errors and log, console mode</summary>
+
+**Office Containers tab**
+
+![Office Containers tab](screenshots/11-dashboard-office-containers.png)
+
+**Repair plan** (Repair > Repair Plan (Preview))
+
+![Repair plan](screenshots/12-dashboard-repair-plan.png)
+
+**Repair preview (WhatIf)**: nothing is changed
+
+![Repair preview](screenshots/13-dashboard-repair-preview.png)
+
+**Errors & Log tab**
+
+![Errors and log](screenshots/14-dashboard-errors-log.png)
+
+**Console health check** (`-NoGui`, Linux test host)
 
 ![Console health check](screenshots/01-console-healthcheck.png)
 
-<details>
-<summary>More: repair plan, HTML report</summary>
+**Console repair plan** (`-NoGui -RepairPlan`)
 
-**Repair plan** (`-NoGui -RepairPlan`)
-
-![Repair plan](screenshots/02-repair-plan.png)
+![Console repair plan](screenshots/02-repair-plan.png)
 
 **HTML report** (written by `-NoGui`)
 
 ![HTML report](screenshots/03-html-report.png)
 
 </details>
-
-Requirements: PowerShell 7.4+ (latest stable at build time 7.6.6), Windows 11 24H2 / Windows Server 2025
-or later (build 26100+). Runs as a standard user; checks that need admin return `Skipped`.
 
 ## Start
 
