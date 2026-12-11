@@ -8,33 +8,12 @@ or later (build 26100+). Runs as a standard user; checks that need admin return 
 
 ## Screenshots
 
-The dashboard running under PowerShell 7 on Windows 11 Enterprise (build 26300). FSLogix isn't installed on this
-machine, so most checks report `Info` or `Skipped` and every repair is `NotNeeded`.
-
-![Dashboard overview](screenshots/10-dashboard-overview.png)
-
-<details>
-<summary>More: Office Containers, repair plan, repair preview, errors and log, console mode</summary>
-
-**Office Containers tab**
-
-![Office Containers tab](screenshots/11-dashboard-office-containers.png)
-
-**Repair plan** (Repair > Repair Plan (Preview))
-
-![Repair plan](screenshots/12-dashboard-repair-plan.png)
-
-**Repair preview (WhatIf)**: nothing is changed
-
-![Repair preview](screenshots/13-dashboard-repair-preview.png)
-
-**Errors & Log tab**
-
-![Errors and log](screenshots/14-dashboard-errors-log.png)
-
-**Console health check** (`-NoGui`, Linux test host)
+Console mode under PowerShell 7 (Linux test host). Dashboard screenshots will be added back once they are retaken on a clean test VM.
 
 ![Console health check](screenshots/01-console-healthcheck.png)
+
+<details>
+<summary>More: console repair plan, HTML report</summary>
 
 **Console repair plan** (`-NoGui -RepairPlan`)
 
