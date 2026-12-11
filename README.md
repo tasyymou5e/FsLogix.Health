@@ -3,6 +3,28 @@
 PowerShell 7 module + menu-driven WPF dashboard for FSLogix health checks. **Default mode is Office
 Containers (ODFC) only** — profile-container checks run only when you switch the container mode.
 
+## Screenshots
+
+Console mode under PowerShell 7.4.6. Taken on a test host without FSLogix installed, so most checks
+report `Skipped` or `Info`; the WPF dashboard needs Windows and isn't shown. More in [screenshots/](screenshots/README.md).
+
+**Console health check** (`-NoGui`)
+
+![Console health check](screenshots/01-console-healthcheck.png)
+
+<details>
+<summary>More: repair plan, HTML report</summary>
+
+**Repair plan** (`-NoGui -RepairPlan`)
+
+![Repair plan](screenshots/02-repair-plan.png)
+
+**HTML report** (written by `-NoGui`)
+
+![HTML report](screenshots/03-html-report.png)
+
+</details>
+
 Requirements: PowerShell 7.4+ (latest stable at build time 7.6.6), Windows 11 24H2 / Windows Server 2025
 or later (build 26100+). Runs as a standard user; checks that need admin return `Skipped`.
 
